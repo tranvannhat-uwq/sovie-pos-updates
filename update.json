@@ -1,9 +1,9 @@
 {
-    "schemaVersion":  1,
-    "packageId":  "com.sovie.pos.android",
-    "versionName":  "1.6.14",
-    "versionCode":  21,
-    "apkSize":  5849066,
-    "sha256":  "4dfecab03a7625a4f11d68b6be108813386773f77fef164edab15e1fb2da96d5",
-    "notes":  "Thêm Sổ quỹ: chốt số dư thực tế làm mốc mới, phiếu cũ không cộng trừ lại; phiếu mới tự cập nhật quỹ. Có lịch sử điều chỉnh và số dư đầu/cuối kỳ; kiểm tra các luồng bán hàng, thu nợ và trả NCC."
+  "schemaVersion": 1,
+  "packageId": "com.sovie.pos.android",
+  "versionName": "1.6.15",
+  "versionCode": 22,
+  "apkSize": 5853162,
+  "sha256": "b56fbb6647661e554d31bfad3c54c383891066bdb868bd3bb8729a7f7c5953f0",
+  "notes": "Thêm bảo hành theo từng sản phẩm, dịch vụ. Đặt thời hạn theo ngày, tháng hoặc năm và tra cứu trong mục Thêm. Đơn chờ hỗ trợ nhận thêm hoặc hoàn cọc, ghi sổ quỹ và tự trừ tiền cọc khi thanh toán hoặc ghi nợ. Phiếu tạm và mã QR hiển thị số tiền còn phải thu."
 }
